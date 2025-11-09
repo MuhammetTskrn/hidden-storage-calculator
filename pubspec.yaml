@@ -1,0 +1,36 @@
+name: hesap_makinesi
+description: Gizli kasa özelliğine sahip hesap makinesi uygulaması.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_secure_storage: ^5.0.2
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.1
+  encrypt: ^5.0.3
+  local_auth: ^2.1.7
+  file_picker: ^8.0.3
+  open_filex: ^4.4.0
+  share_plus: ^7.2.2
+  provider: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/calculator_icon.png"
+  adaptive_icon_background: "#FF9800"
+  adaptive_icon_foreground: "assets/icon/calculator_icon.png"
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Secret Vault</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#13b9a5",
+              "background-light": "#f6f8f8",
+              "background-dark": "#11211f",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-10 flex items-center justify-between bg-background-light/80 p-4 pb-3 backdrop-blur-sm dark:bg-background-dark/80">
+<div class="flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-zinc-900 dark:text-zinc-200">arrow_back</span>
+</div>
+<h1 class="flex-1 text-center text-lg font-bold tracking-tight text-zinc-900 dark:text-zinc-200">Secret Vault</h1>
+<div class="flex size-10 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined text-zinc-900 dark:text-zinc-200">search</span>
+</div>
+</header>
+<!-- Main Content Grid -->
+<main class="flex-1 p-4 pt-2">
+<div class="grid grid-cols-[repeat(auto-fit,minmax(150px,1fr))] gap-4">
+<div class="flex flex-col items-start gap-3 rounded-lg bg-zinc-100 p-4 shadow-sm transition-all hover:bg-zinc-200/80 dark:bg-zinc-800/50 dark:hover:bg-zinc-800">
+<span class="material-symbols-outlined text-primary text-3xl">folder</span>
+<h2 class="font-semibold text-zinc-800 dark:text-zinc-200">Documents</h2>
+</div>
+<div class="flex flex-col items-start gap-3 rounded-lg bg-zinc-100 p-4 shadow-sm transition-all hover:bg-zinc-200/80 dark:bg-zinc-800/50 dark:hover:bg-zinc-800">
+<span class="material-symbols-outlined text-primary text-3xl">folder</span>
+<h2 class="font-semibold text-zinc-800 dark:text-zinc-200">Images</h2>
+</div>
+<div class="flex flex-col items-start gap-3 rounded-lg bg-zinc-100 p-4 shadow-sm transition-all hover:bg-zinc-200/80 dark:bg-zinc-800/50 dark:hover:bg-zinc-800">
+<span class="material-symbols-outlined text-primary text-3xl">folder</span>
+<h2 class="font-semibold text-zinc-800 dark:text-zinc-200">Recordings</h2>
+</div>
+<div class="flex flex-col items-start gap-3 rounded-lg bg-zinc-100 p-4 shadow-sm transition-all hover:bg-zinc-200/80 dark:bg-zinc-800/50 dark:hover:bg-zinc-800">
+<span class="material-symbols-outlined text-primary text-3xl">folder</span>
+<h2 class="font-semibold text-zinc-800 dark:text-zinc-200">Videos</h2>
+</div>
+<div class="flex flex-col items-start gap-3 rounded-lg bg-zinc-100 p-4 shadow-sm transition-all hover:bg-zinc-200/80 dark:bg-zinc-800/50 dark:hover:bg-zinc-800">
+<span class="material-symbols-outlined text-primary text-3xl">folder</span>
+<h2 class="font-semibold text-zinc-800 dark:text-zinc-200">Work Files</h2>
+</div>
+<div class="flex flex-col items-start gap-3 rounded-lg bg-zinc-100 p-4 shadow-sm transition-all hover:bg-zinc-200/80 dark:bg-zinc-800/50 dark:hover:bg-zinc-800">
+<span class="material-symbols-outlined text-primary text-3xl">folder</span>
+<h2 class="font-semibold text-zinc-800 dark:text-zinc-200">Personal</h2>
+</div>
+<div class="flex flex-col items-start gap-3 rounded-lg bg-zinc-100 p-4 shadow-sm transition-all hover:bg-zinc-200/80 dark:bg-zinc-800/50 dark:hover:bg-zinc-800">
+<span class="material-symbols-outlined text-primary text-3xl">folder</span>
+<h2 class="font-semibold text-zinc-800 dark:text-zinc-200">Travel Plans</h2>
+</div>
+<div class="flex flex-col items-start gap-3 rounded-lg bg-zinc-100 p-4 shadow-sm transition-all hover:bg-zinc-200/80 dark:bg-zinc-800/50 dark:hover:bg-zinc-800">
+<span class="material-symbols-outlined text-primary text-3xl">description</span>
+<h2 class="font-semibold text-zinc-800 dark:text-zinc-200">My Secret Note</h2>
+</div>
+</div>
+</main>
+<!-- Floating Action Buttons -->
+<div class="pointer-events-none fixed bottom-0 right-0 z-20 h-full w-full">
+<div class="pointer-events-auto absolute bottom-6 right-6 flex flex-col items-center gap-4">
+<button class="flex h-12 w-12 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary/20 text-primary shadow-lg backdrop-blur-sm transition-all hover:bg-primary/30 dark:bg-primary/30 dark:hover:bg-primary/40">
+<span class="material-symbols-outlined text-2xl">description</span>
+</button>
+<button class="flex h-14 w-14 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary text-white shadow-xl transition-transform hover:scale-105">
+<span class="material-symbols-outlined text-3xl">create_new_folder</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>

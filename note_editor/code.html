@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Note Editor</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#13b9a5",
+              "background-light": "#f6f8f8",
+              "background-dark": "#11211f",
+              // Light Mode specific as per user request
+              "light-bg": "#FDFDFD",
+              "light-text-primary": "#1C1C1E",
+              "light-text-secondary": "#8A8A8E",
+              // Dark Mode specific as per user request
+              "dark-bg": "#121212",
+              "dark-text-primary": "#EAEAEA",
+              "dark-text-secondary": "#9E9E9E",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display">
+<div class="relative flex h-screen w-full flex-col bg-light-bg dark:bg-dark-bg group/design-root overflow-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-light-bg dark:bg-dark-bg p-4 pb-2 justify-between shrink-0">
+<div class="flex w-12 items-center justify-start">
+<button class="flex items-center justify-center rounded-full h-10 w-10 text-light-text-primary dark:text-dark-text-primary">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+</div>
+<h2 class="text-light-text-secondary dark:text-dark-text-secondary text-sm font-normal leading-tight tracking-[-0.015em] text-center flex-1">Last Edited: Oct 26, 2:15 PM</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex items-center justify-center rounded-full h-10 w-10 text-light-text-primary dark:text-dark-text-primary">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Main Content Area / Text Field -->
+<div class="flex flex-col flex-1 max-w-[480px] w-full mx-auto">
+<label class="flex flex-col flex-1 h-full px-4 pt-3 pb-0">
+<textarea class="form-input flex w-full min-w-0 flex-1 resize-none overflow-y-auto rounded-none text-light-text-primary dark:text-dark-text-primary focus:outline-0 focus:ring-0 border-none bg-transparent p-4 text-base font-normal leading-relaxed placeholder:text-light-text-secondary dark:placeholder:text-dark-text-secondary" placeholder="Start typing..."></textarea>
+</label>
+</div>
+<!-- iOS Keyboard -->
+<div class="w-full bg-center bg-no-repeat bg-cover rounded-none shrink-0 group-[:not(.dark)]/design-root:hidden" data-alt="Dark mode iOS keyboard UI" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCPf4V6aMTYpSgD5WC9gXSoNWTPhEUgil3ll9CBeQtyh8jcnQIXGSXN5GeNlxsraba5amhsbUGXtMpgy6SYOaF1GWFeouwmH5AloTZbBvTIkZsN-KbqB6I_X4Y94FxRuaLFRfUVABPbNFZHuIgKFK2sUTqqopYxkH2VohMUwbQMJBJo-fQ9TT8mi1ySN8wrXc9efBqK28Vynw8g2yd2HggKmaCXBZB-0oeFZ_dPnGbBOBIG4fvDZ2FfssKgCmf0vo78E2s5RmeyerM"); aspect-ratio: 390 / 320;'></div>
+<div class="w-full bg-center bg-no-repeat bg-cover rounded-none shrink-0 group-[.dark]/design-root:hidden" data-alt="Light mode iOS keyboard UI" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDnLFmHZXUE67O62CGX2gentKO3YG-ADtzM0n6-5s6w6cb84g5en-UfckVC9Eo7Jv9YYOQr6jRXSec-HdVvexB6PZnqUDeYqgNC2XuE6wGVzNbD4aw5WKfhBLRpGv5lmrdd8XV3Z-p-KFoyScpmwq7aoHA5ujh_SgnAK-Gkefz6d4U3Pf7uZ2Q8auQ4LDU0vTRyR7gj8xmy4_U7A3WQ7cpzABFOJtmezh3L8APdrU-kjF7eUDGN_gtzPXuy3EJmClpRKdTal0_W4Lo"); aspect-ratio: 390 / 320;'></div>
+</div>
+</body></html>
